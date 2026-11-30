@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-11-29 04:04:48 UTC
+// Last updated: 2026-11-30 04:38:43 UTC
 const newsData = [
     {
         id: 1,
-        title: "Flying delivery robots prompt concern about noise, safety, and more",
-        excerpt: "Flying delivery robots prompt concern about noise, safety, and more...",
+        title: "Taiwan emerges as alternative to Chinese drone supply chain",
+        excerpt: "Taiwan emerges as alternative to Chinese drone supply chain...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-29",
-        url: "https://spectrum.ieee.org/drone-delivery-noise"
+        date: "2026-11-30",
+        url: "https://spectrum.ieee.org/taiwan-drone-supply-chain"
     },
     {
         id: 2,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
+        title: "Drones, autonomy, software, and communications lead the roster",
+        excerpt: "Drones, autonomy, software, and communications lead the roster...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-29",
-        url: "https://spectrum.ieee.org/video-friday-disaster-response-robots"
+        date: "2026-11-30",
+        url: "https://spectrum.ieee.org/ukraine-weapons"
     },
     {
         id: 3,
-        title: "Hurricane modeling could improve with repurposed tech",
-        excerpt: "Hurricane modeling could improve with repurposed tech...",
+        title: "Killer drones spot landmarks as they fly to their targets",
+        excerpt: "Killer drones spot landmarks as they fly to their targets...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-29",
-        url: "https://spectrum.ieee.org/earthquake-sensor-hurricanes"
+        date: "2026-11-30",
+        url: "https://spectrum.ieee.org/ukraine-killer-drones"
     },
     {
         id: 4,
-        title: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more",
-        excerpt: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more...",
+        title: "Airships are becoming a vital part of the country’s anti-drone efforts",
+        excerpt: "Airships are becoming a vital part of the country’s anti-drone efforts...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-29",
-        url: "https://spectrum.ieee.org/video-friday-unitree-superhuman"
+        date: "2026-11-30",
+        url: "https://spectrum.ieee.org/airships-drones-ukraine"
     }
 ];
 
