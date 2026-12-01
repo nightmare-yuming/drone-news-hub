@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-11-30 04:38:43 UTC
+// Last updated: 2026-12-01 12:28:17 UTC
 const newsData = [
     {
         id: 1,
-        title: "Taiwan emerges as alternative to Chinese drone supply chain",
-        excerpt: "Taiwan emerges as alternative to Chinese drone supply chain...",
+        title: "The Spatial Web standard connects devices, robots, and AI agents",
+        excerpt: "The Spatial Web standard connects devices, robots, and AI agents...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-30",
-        url: "https://spectrum.ieee.org/taiwan-drone-supply-chain"
+        date: "2026-12-01",
+        url: "https://spectrum.ieee.org/spatial-web-standard"
     },
     {
         id: 2,
-        title: "Drones, autonomy, software, and communications lead the roster",
-        excerpt: "Drones, autonomy, software, and communications lead the roster...",
+        title: "Drones and situation rooms inform responses to floods and cyclones",
+        excerpt: "Drones and situation rooms inform responses to floods and cyclones...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-30",
-        url: "https://spectrum.ieee.org/ukraine-weapons"
+        date: "2026-12-01",
+        url: "https://spectrum.ieee.org/disaster-response-tech-mozambique"
     },
     {
         id: 3,
-        title: "Killer drones spot landmarks as they fly to their targets",
-        excerpt: "Killer drones spot landmarks as they fly to their targets...",
+        title: "Telecom companies say 5G offers lower latency and better security",
+        excerpt: "Telecom companies say 5G offers lower latency and better security...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-30",
-        url: "https://spectrum.ieee.org/ukraine-killer-drones"
+        date: "2026-12-01",
+        url: "https://spectrum.ieee.org/private-5g-vodafone"
     },
     {
         id: 4,
-        title: "Airships are becoming a vital part of the country’s anti-drone efforts",
-        excerpt: "Airships are becoming a vital part of the country’s anti-drone efforts...",
+        title: "In a series of experiments, researchers showed how to intercept transmissions and hoist control of popular Internet of Things devices",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-11-30",
-        url: "https://spectrum.ieee.org/airships-drones-ukraine"
+        date: "2026-12-01",
+        url: "https://spectrum.ieee.org/iot-security-risks-drones-vibrators-iot-devices-kids-toys-vulnerable-to-hacking"
     }
 ];
 
