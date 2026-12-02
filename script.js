@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-01 12:28:17 UTC
+// Last updated: 2026-12-02 18:40:55 UTC
 const newsData = [
     {
         id: 1,
-        title: "The Spatial Web standard connects devices, robots, and AI agents",
-        excerpt: "The Spatial Web standard connects devices, robots, and AI agents...",
+        title: "Flying delivery robots prompt concern about noise, safety, and more",
+        excerpt: "Flying delivery robots prompt concern about noise, safety, and more...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-01",
-        url: "https://spectrum.ieee.org/spatial-web-standard"
+        date: "2026-12-02",
+        url: "https://spectrum.ieee.org/drone-delivery-noise"
     },
     {
         id: 2,
-        title: "Drones and situation rooms inform responses to floods and cyclones",
-        excerpt: "Drones and situation rooms inform responses to floods and cyclones...",
+        title: "Your weekly selection of awesome robot videos",
+        excerpt: "Your weekly selection of awesome robot videos...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-01",
-        url: "https://spectrum.ieee.org/disaster-response-tech-mozambique"
+        date: "2026-12-02",
+        url: "https://spectrum.ieee.org/video-friday-disaster-response-robots"
     },
     {
         id: 3,
-        title: "Telecom companies say 5G offers lower latency and better security",
-        excerpt: "Telecom companies say 5G offers lower latency and better security...",
+        title: "Hurricane modeling could improve with repurposed tech",
+        excerpt: "Hurricane modeling could improve with repurposed tech...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-01",
-        url: "https://spectrum.ieee.org/private-5g-vodafone"
+        date: "2026-12-02",
+        url: "https://spectrum.ieee.org/earthquake-sensor-hurricanes"
     },
     {
         id: 4,
-        title: "In a series of experiments, researchers showed how to intercept transmissions and hoist control of popular Internet of Things devices",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more",
+        excerpt: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-01",
-        url: "https://spectrum.ieee.org/iot-security-risks-drones-vibrators-iot-devices-kids-toys-vulnerable-to-hacking"
+        date: "2026-12-02",
+        url: "https://spectrum.ieee.org/video-friday-unitree-superhuman"
     }
 ];
 
