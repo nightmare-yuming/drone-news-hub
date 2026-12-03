@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-02 18:40:55 UTC
+// Last updated: 2026-12-03 22:24:56 UTC
 const newsData = [
     {
         id: 1,
-        title: "Flying delivery robots prompt concern about noise, safety, and more",
-        excerpt: "Flying delivery robots prompt concern about noise, safety, and more...",
+        title: "Hitchhiker latches on using trajectory tracking and suction cups",
+        excerpt: "Hitchhiker latches on using trajectory tracking and suction cups...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-02",
-        url: "https://spectrum.ieee.org/drone-delivery-noise"
+        date: "2026-12-03",
+        url: "https://spectrum.ieee.org/drone-landing-2659913493"
     },
     {
         id: 2,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
+        title: "An electric hydrofoiling bicycle, consumer lidar, and an air conditioner that uses water instead of coolant caught my attention at CES 2020",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-02",
-        url: "https://spectrum.ieee.org/video-friday-disaster-response-robots"
+        date: "2026-12-03",
+        url: "https://spectrum.ieee.org/ces-2020-the-bestand-wildestgadgets-of-the-show"
     },
     {
         id: 3,
-        title: "Hurricane modeling could improve with repurposed tech",
-        excerpt: "Hurricane modeling could improve with repurposed tech...",
+        title: "How UAVs benefit consumers through faster estimates, quicker response times and faster delivery of benefits",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-02",
-        url: "https://spectrum.ieee.org/earthquake-sensor-hurricanes"
+        date: "2026-12-03",
+        url: "https://spectrum.ieee.org/changing-the-landscape-of-the-insurance-market"
     },
     {
         id: 4,
-        title: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more",
-        excerpt: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more...",
+        title: "Learn about new drones, smart home gadgets, and mesh networks in this live broadcast from the CES show floor",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-02",
-        url: "https://spectrum.ieee.org/video-friday-unitree-superhuman"
+        date: "2026-12-03",
+        url: "https://spectrum.ieee.org/ces-2018-gadgets-and-technology-on-the-showfloor"
     }
 ];
 
