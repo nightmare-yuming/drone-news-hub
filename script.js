@@ -3,7 +3,7 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-04 11:44:43 UTC
+// Last updated: 2026-12-05 04:50:03 UTC
 const newsData = [
     {
         id: 1,
@@ -11,7 +11,7 @@ const newsData = [
         excerpt: "Flying delivery robots prompt concern about noise, safety, and more...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-04",
+        date: "2026-12-05",
         url: "https://spectrum.ieee.org/drone-delivery-noise"
     },
     {
@@ -20,26 +20,26 @@ const newsData = [
         excerpt: "Your weekly selection of awesome robot videos...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-04",
+        date: "2026-12-05",
         url: "https://spectrum.ieee.org/video-friday-disaster-response-robots"
     },
     {
         id: 3,
-        title: "Hurricane modeling could improve with repurposed tech",
-        excerpt: "Hurricane modeling could improve with repurposed tech...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-04",
-        url: "https://spectrum.ieee.org/earthquake-sensor-hurricanes"
-    },
-    {
-        id: 4,
         title: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more",
         excerpt: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-04",
+        date: "2026-12-05",
         url: "https://spectrum.ieee.org/video-friday-unitree-superhuman"
+    },
+    {
+        id: 4,
+        title: "Using its spiny feet, Ice Dart can latch on to glaciers and drifting icebergs, allowing for long-term monitoring",
+        excerpt: "Using its spiny feet, Ice Dart can latch on to glaciers and drifting icebergs, allowing for long-term monitoring...",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-05",
+        url: "https://spectrum.ieee.org/arctic-iceberg-drones"
     }
 ];
 
