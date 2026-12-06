@@ -3,43 +3,16 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-05 04:50:03 UTC
+// Last updated: 2026-12-06 04:25:11 UTC
 const newsData = [
     {
         id: 1,
-        title: "Flying delivery robots prompt concern about noise, safety, and more",
-        excerpt: "Flying delivery robots prompt concern about noise, safety, and more...",
+        title: "This budget system probes beneath the ice to discover its secrets",
+        excerpt: "This budget system probes beneath the ice to discover its secrets...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-05",
-        url: "https://spectrum.ieee.org/drone-delivery-noise"
-    },
-    {
-        id: 2,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-05",
-        url: "https://spectrum.ieee.org/video-friday-disaster-response-robots"
-    },
-    {
-        id: 3,
-        title: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more",
-        excerpt: "Your awesome selection of videos this week shows robots that drum, weld, farm, play soccer, help at home, operate heavy equipment, and more...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-05",
-        url: "https://spectrum.ieee.org/video-friday-unitree-superhuman"
-    },
-    {
-        id: 4,
-        title: "Using its spiny feet, Ice Dart can latch on to glaciers and drifting icebergs, allowing for long-term monitoring",
-        excerpt: "Using its spiny feet, Ice Dart can latch on to glaciers and drifting icebergs, allowing for long-term monitoring...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-05",
-        url: "https://spectrum.ieee.org/arctic-iceberg-drones"
+        date: "2026-12-06",
+        url: "https://spectrum.ieee.org/drone-ice-radar"
     }
 ];
 
