@@ -3,43 +3,34 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-07 04:46:32 UTC
+// Last updated: 2026-12-08 08:44:44 UTC
 const newsData = [
     {
         id: 1,
-        title: "Combining drones and machine learning to demine Ukrainian battlefields",
-        excerpt: "Combining drones and machine learning to demine Ukrainian battlefields...",
+        title: "Simulations suggest that the approach can achieve early wildfire detection with 99 percent accuracy",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-07",
-        url: "https://spectrum.ieee.org/clear-land-mines-drones-ai"
+        date: "2026-12-08",
+        url: "https://spectrum.ieee.org/drones-sensors-wildfire-detection"
     },
     {
         id: 2,
-        title: "This startup is reinventing the process of demining",
-        excerpt: "This startup is reinventing the process of demining...",
+        title: "Drones or airplanes might be able to quickly map seafloors and inspect shipwrecks using the photoacoustic method",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-07",
-        url: "https://spectrum.ieee.org/ukraine-drones"
+        date: "2026-12-08",
+        url: "https://spectrum.ieee.org/lightdriven-sonar-could-survey-the-oceans-from-the-air"
     },
     {
         id: 3,
-        title: "Senseiver brings AI closer to the edge",
-        excerpt: "Senseiver brings AI closer to the edge...",
+        title: "A new approach allows unmanned aerial vehicles to deliver power wirelessly to remote sensors",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-07",
-        url: "https://spectrum.ieee.org/orphan-wells"
-    },
-    {
-        id: 4,
-        title: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory",
-        excerpt: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-07",
-        url: "https://spectrum.ieee.org/liquid-neural-networks"
+        date: "2026-12-08",
+        url: "https://spectrum.ieee.org/uavs-prove-usefuldelivering-remote-power-charging-services"
     }
 ];
 
