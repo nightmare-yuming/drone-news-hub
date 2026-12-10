@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-09 08:05:40 UTC
+// Last updated: 2026-12-10 11:40:13 UTC
 const newsData = [
     {
         id: 1,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
+        title: "Grid-scale storage, tumor-busting ultrasound, and more cutting-edge projects are bubbling up this year",
+        excerpt: "Grid-scale storage, tumor-busting ultrasound, and more cutting-edge projects are bubbling up this year...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-09",
-        url: "https://spectrum.ieee.org/video-friday-home-cable-robot"
+        date: "2026-12-10",
+        url: "https://spectrum.ieee.org/tech-in-2026"
     },
     {
         id: 2,
-        title: "Flying delivery robots prompt concern about noise, safety, and more",
-        excerpt: "Flying delivery robots prompt concern about noise, safety, and more...",
+        title: "As Ukraine’s energy infrastructure gets pummeled, the nation’s allies have yet to answer desperate calls for support",
+        excerpt: "As Ukraine’s energy infrastructure gets pummeled, the nation’s allies have yet to answer desperate calls for support...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-09",
-        url: "https://spectrum.ieee.org/drone-delivery-noise"
+        date: "2026-12-10",
+        url: "https://spectrum.ieee.org/russia-targets-ukraine-grid"
     },
     {
         id: 3,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
+        title: "Smart image analysis algorithms, fed by cameras carried by drones and ground vehicles, can help power companies prevent forest fires",
+        excerpt: "Smart image analysis algorithms, fed by cameras carried by drones and ground vehicles, can help power companies prevent forest fires...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-09",
-        url: "https://spectrum.ieee.org/video-friday-disaster-response-robots"
+        date: "2026-12-10",
+        url: "https://spectrum.ieee.org/smokey-the-ai"
     },
     {
         id: 4,
-        title: "Hurricane modeling could improve with repurposed tech",
-        excerpt: "Hurricane modeling could improve with repurposed tech...",
+        title: "A zinc-air battery made partly of Kevlar can be used to support weight, not just add to it",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-09",
-        url: "https://spectrum.ieee.org/earthquake-sensor-hurricanes"
+        date: "2026-12-10",
+        url: "https://spectrum.ieee.org/a-structural-battery-that-makes-up-the-machine-that-it-powers"
     }
 ];
 
