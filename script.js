@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-10 11:40:13 UTC
+// Last updated: 2026-12-11 12:25:03 UTC
 const newsData = [
     {
         id: 1,
-        title: "Grid-scale storage, tumor-busting ultrasound, and more cutting-edge projects are bubbling up this year",
-        excerpt: "Grid-scale storage, tumor-busting ultrasound, and more cutting-edge projects are bubbling up this year...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-10",
-        url: "https://spectrum.ieee.org/tech-in-2026"
-    },
-    {
-        id: 2,
-        title: "As Ukraine’s energy infrastructure gets pummeled, the nation’s allies have yet to answer desperate calls for support",
-        excerpt: "As Ukraine’s energy infrastructure gets pummeled, the nation’s allies have yet to answer desperate calls for support...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-10",
-        url: "https://spectrum.ieee.org/russia-targets-ukraine-grid"
-    },
-    {
-        id: 3,
-        title: "Smart image analysis algorithms, fed by cameras carried by drones and ground vehicles, can help power companies prevent forest fires",
-        excerpt: "Smart image analysis algorithms, fed by cameras carried by drones and ground vehicles, can help power companies prevent forest fires...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-10",
-        url: "https://spectrum.ieee.org/smokey-the-ai"
-    },
-    {
-        id: 4,
-        title: "A zinc-air battery made partly of Kevlar can be used to support weight, not just add to it",
+        title: "Medical drones arrived 90 to 120 seconds faster than an ambulance during tests conducted with fake patients placed in Iraq's busy city streets",
         excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-10",
-        url: "https://spectrum.ieee.org/a-structural-battery-that-makes-up-the-machine-that-it-powers"
+        date: "2026-12-11",
+        url: "https://spectrum.ieee.org/drone-vs-ambulance-drone-wins"
+    },
+    {
+        id: 2,
+        title: "For real and simulated drones, piloting with torso movements outperforms a joystick every time—and it’s easier to learn",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-11",
+        url: "https://spectrum.ieee.org/flying-a-drone-with-your-body"
+    },
+    {
+        id: 3,
+        title: "In Vanuatu, delivery drones will fly vaccines to isolated villages beginning in September",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-11",
+        url: "https://spectrum.ieee.org/drone-delivery-becomes-a-reality-in-remote-pacific-islands"
+    },
+    {
+        id: 4,
+        title: "In Rwanda, the drone delivery startup Zipline is now bringing blood across mountains",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-11",
+        url: "https://spectrum.ieee.org/when-drone-delivery-makes-sense-when-youre-flying-lifesaving-blood-to-hospitals"
     }
 ];
 
