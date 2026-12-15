@@ -3,43 +3,16 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-14 11:08:08 UTC
+// Last updated: 2026-12-15 17:10:10 UTC
 const newsData = [
     {
         id: 1,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
+        title: "This budget system probes beneath the ice to discover its secrets",
+        excerpt: "This budget system probes beneath the ice to discover its secrets...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-14",
-        url: "https://spectrum.ieee.org/video-friday-home-cable-robot"
-    },
-    {
-        id: 2,
-        title: "Flying delivery robots prompt concern about noise, safety, and more",
-        excerpt: "Flying delivery robots prompt concern about noise, safety, and more...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-14",
-        url: "https://spectrum.ieee.org/drone-delivery-noise"
-    },
-    {
-        id: 3,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-14",
-        url: "https://spectrum.ieee.org/video-friday-disaster-response-robots"
-    },
-    {
-        id: 4,
-        title: "Hurricane modeling could improve with repurposed tech",
-        excerpt: "Hurricane modeling could improve with repurposed tech...",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-14",
-        url: "https://spectrum.ieee.org/earthquake-sensor-hurricanes"
+        date: "2026-12-15",
+        url: "https://spectrum.ieee.org/drone-ice-radar"
     }
 ];
 
