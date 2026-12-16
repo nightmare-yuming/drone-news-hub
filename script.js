@@ -3,16 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-15 17:10:10 UTC
+// Last updated: 2026-12-16 10:22:39 UTC
 const newsData = [
     {
         id: 1,
-        title: "This budget system probes beneath the ice to discover its secrets",
-        excerpt: "This budget system probes beneath the ice to discover its secrets...",
+        title: "Combining drones and machine learning to demine Ukrainian battlefields",
+        excerpt: "Combining drones and machine learning to demine Ukrainian battlefields...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-15",
-        url: "https://spectrum.ieee.org/drone-ice-radar"
+        date: "2026-12-16",
+        url: "https://spectrum.ieee.org/clear-land-mines-drones-ai"
+    },
+    {
+        id: 2,
+        title: "This startup is reinventing the process of demining",
+        excerpt: "This startup is reinventing the process of demining...",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-16",
+        url: "https://spectrum.ieee.org/ukraine-drones"
+    },
+    {
+        id: 3,
+        title: "Senseiver brings AI closer to the edge",
+        excerpt: "Senseiver brings AI closer to the edge...",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-16",
+        url: "https://spectrum.ieee.org/orphan-wells"
+    },
+    {
+        id: 4,
+        title: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory",
+        excerpt: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory...",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-16",
+        url: "https://spectrum.ieee.org/liquid-neural-networks"
     }
 ];
 
