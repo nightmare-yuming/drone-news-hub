@@ -3,16 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-17 03:37:32 UTC
+// Last updated: 2026-12-18 02:51:38 UTC
 const newsData = [
     {
         id: 1,
-        title: "This budget system probes beneath the ice to discover its secrets",
-        excerpt: "This budget system probes beneath the ice to discover its secrets...",
+        title: "Airbus says air taxis could become a popular transportation option for urbanites",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-17",
-        url: "https://spectrum.ieee.org/drone-ice-radar"
+        date: "2026-12-18",
+        url: "https://spectrum.ieee.org/airbus-people-want-and-will-use-air-taxis"
+    },
+    {
+        id: 2,
+        title: "Half a flying robocar",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-18",
+        url: "https://spectrum.ieee.org/whats-edgier-than-a-flying-robocar"
+    },
+    {
+        id: 3,
+        title: "Dubai officials say they'll have an autonomous drone taxi service up and running this year, but if they do, we'd suggest that you never ever use it",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-18",
+        url: "https://spectrum.ieee.org/an-autonomous-passenger-drone-seems-like-a-terrible-idea"
+    },
+    {
+        id: 4,
+        title: "Fly my pretties! Vans will release and retrieve drones and wheeled cargo bots",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-18",
+        url: "https://spectrum.ieee.org/mercedes-tries-to-conquer-the-last-mile-with-cute-delivery-bots"
     }
 ];
 
