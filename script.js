@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-18 02:51:38 UTC
+// Last updated: 2026-12-19 02:48:22 UTC
 const newsData = [
     {
         id: 1,
-        title: "Airbus says air taxis could become a popular transportation option for urbanites",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "Air, sea, and land drones hold the line in Ukraine—and transform warfare",
+        excerpt: "Air, sea, and land drones hold the line in Ukraine—and transform warfare...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-18",
-        url: "https://spectrum.ieee.org/airbus-people-want-and-will-use-air-taxis"
+        date: "2026-12-19",
+        url: "https://spectrum.ieee.org/top-military-tech-news-2026"
     },
     {
         id: 2,
-        title: "Half a flying robocar",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "XPrize finalist tech combines with drone responders to act quickly",
+        excerpt: "XPrize finalist tech combines with drone responders to act quickly...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-18",
-        url: "https://spectrum.ieee.org/whats-edgier-than-a-flying-robocar"
+        date: "2026-12-19",
+        url: "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"
     },
     {
         id: 3,
-        title: "Dubai officials say they'll have an autonomous drone taxi service up and running this year, but if they do, we'd suggest that you never ever use it",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "Retrofitting sites and moving servers underground pose engineering challenges",
+        excerpt: "Retrofitting sites and moving servers underground pose engineering challenges...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-18",
-        url: "https://spectrum.ieee.org/an-autonomous-passenger-drone-seems-like-a-terrible-idea"
+        date: "2026-12-19",
+        url: "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
     },
     {
         id: 4,
-        title: "Fly my pretties! Vans will release and retrieve drones and wheeled cargo bots",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "Your weekly selection of awesome robot videos",
+        excerpt: "Your weekly selection of awesome robot videos...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-18",
-        url: "https://spectrum.ieee.org/mercedes-tries-to-conquer-the-last-mile-with-cute-delivery-bots"
+        date: "2026-12-19",
+        url: "https://spectrum.ieee.org/video-friday-home-cable-robot"
     }
 ];
 
