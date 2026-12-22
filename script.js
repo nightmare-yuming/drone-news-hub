@@ -3,7 +3,7 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-21 02:48:32 UTC
+// Last updated: 2026-12-22 04:29:33 UTC
 const newsData = [
     {
         id: 1,
@@ -11,7 +11,7 @@ const newsData = [
         excerpt: "Air, sea, and land drones hold the line in Ukraine—and transform warfare...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-21",
+        date: "2026-12-22",
         url: "https://spectrum.ieee.org/top-military-tech-news-2026"
     },
     {
@@ -20,7 +20,7 @@ const newsData = [
         excerpt: "XPrize finalist tech combines with drone responders to act quickly...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-21",
+        date: "2026-12-22",
         url: "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"
     },
     {
@@ -29,7 +29,7 @@ const newsData = [
         excerpt: "Retrofitting sites and moving servers underground pose engineering challenges...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-21",
+        date: "2026-12-22",
         url: "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
     },
     {
@@ -38,7 +38,7 @@ const newsData = [
         excerpt: "Your weekly selection of awesome robot videos...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-21",
+        date: "2026-12-22",
         url: "https://spectrum.ieee.org/video-friday-home-cable-robot"
     }
 ];
