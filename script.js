@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-22 04:29:33 UTC
+// Last updated: 2026-12-23 03:44:56 UTC
 const newsData = [
     {
         id: 1,
-        title: "Air, sea, and land drones hold the line in Ukraine—and transform warfare",
-        excerpt: "Air, sea, and land drones hold the line in Ukraine—and transform warfare...",
+        title: "Combining drones and machine learning to demine Ukrainian battlefields",
+        excerpt: "Combining drones and machine learning to demine Ukrainian battlefields...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-22",
-        url: "https://spectrum.ieee.org/top-military-tech-news-2026"
+        date: "2026-12-23",
+        url: "https://spectrum.ieee.org/clear-land-mines-drones-ai"
     },
     {
         id: 2,
-        title: "XPrize finalist tech combines with drone responders to act quickly",
-        excerpt: "XPrize finalist tech combines with drone responders to act quickly...",
+        title: "This startup is reinventing the process of demining",
+        excerpt: "This startup is reinventing the process of demining...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-22",
-        url: "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"
+        date: "2026-12-23",
+        url: "https://spectrum.ieee.org/ukraine-drones"
     },
     {
         id: 3,
-        title: "Retrofitting sites and moving servers underground pose engineering challenges",
-        excerpt: "Retrofitting sites and moving servers underground pose engineering challenges...",
+        title: "Senseiver brings AI closer to the edge",
+        excerpt: "Senseiver brings AI closer to the edge...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-22",
-        url: "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
+        date: "2026-12-23",
+        url: "https://spectrum.ieee.org/orphan-wells"
     },
     {
         id: 4,
-        title: "Your weekly selection of awesome robot videos",
-        excerpt: "Your weekly selection of awesome robot videos...",
+        title: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory",
+        excerpt: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-22",
-        url: "https://spectrum.ieee.org/video-friday-home-cable-robot"
+        date: "2026-12-23",
+        url: "https://spectrum.ieee.org/liquid-neural-networks"
     }
 ];
 
