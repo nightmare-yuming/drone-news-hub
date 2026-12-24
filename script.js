@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-23 03:44:56 UTC
+// Last updated: 2026-12-24 03:48:11 UTC
 const newsData = [
     {
         id: 1,
-        title: "Combining drones and machine learning to demine Ukrainian battlefields",
-        excerpt: "Combining drones and machine learning to demine Ukrainian battlefields...",
+        title: "Airbus says air taxis could become a popular transportation option for urbanites",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-23",
-        url: "https://spectrum.ieee.org/clear-land-mines-drones-ai"
+        date: "2026-12-24",
+        url: "https://spectrum.ieee.org/airbus-people-want-and-will-use-air-taxis"
     },
     {
         id: 2,
-        title: "This startup is reinventing the process of demining",
-        excerpt: "This startup is reinventing the process of demining...",
+        title: "Half a flying robocar",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-23",
-        url: "https://spectrum.ieee.org/ukraine-drones"
+        date: "2026-12-24",
+        url: "https://spectrum.ieee.org/whats-edgier-than-a-flying-robocar"
     },
     {
         id: 3,
-        title: "Senseiver brings AI closer to the edge",
-        excerpt: "Senseiver brings AI closer to the edge...",
+        title: "Dubai officials say they'll have an autonomous drone taxi service up and running this year, but if they do, we'd suggest that you never ever use it",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-23",
-        url: "https://spectrum.ieee.org/orphan-wells"
+        date: "2026-12-24",
+        url: "https://spectrum.ieee.org/an-autonomous-passenger-drone-seems-like-a-terrible-idea"
     },
     {
         id: 4,
-        title: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory",
-        excerpt: "Drones equipped with liquid neural networks edged out other AI systems when navigating unknown territory...",
+        title: "Fly my pretties! Vans will release and retrieve drones and wheeled cargo bots",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-23",
-        url: "https://spectrum.ieee.org/liquid-neural-networks"
+        date: "2026-12-24",
+        url: "https://spectrum.ieee.org/mercedes-tries-to-conquer-the-last-mile-with-cute-delivery-bots"
     }
 ];
 
