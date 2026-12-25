@@ -3,43 +3,16 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-24 03:48:11 UTC
+// Last updated: 2026-12-25 03:31:55 UTC
 const newsData = [
     {
         id: 1,
-        title: "Airbus says air taxis could become a popular transportation option for urbanites",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "This budget system probes beneath the ice to discover its secrets",
+        excerpt: "This budget system probes beneath the ice to discover its secrets...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-24",
-        url: "https://spectrum.ieee.org/airbus-people-want-and-will-use-air-taxis"
-    },
-    {
-        id: 2,
-        title: "Half a flying robocar",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-24",
-        url: "https://spectrum.ieee.org/whats-edgier-than-a-flying-robocar"
-    },
-    {
-        id: 3,
-        title: "Dubai officials say they'll have an autonomous drone taxi service up and running this year, but if they do, we'd suggest that you never ever use it",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-24",
-        url: "https://spectrum.ieee.org/an-autonomous-passenger-drone-seems-like-a-terrible-idea"
-    },
-    {
-        id: 4,
-        title: "Fly my pretties! Vans will release and retrieve drones and wheeled cargo bots",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
-        category: "technology",
-        source: "IEEE Spectrum",
-        date: "2026-12-24",
-        url: "https://spectrum.ieee.org/mercedes-tries-to-conquer-the-last-mile-with-cute-delivery-bots"
+        date: "2026-12-25",
+        url: "https://spectrum.ieee.org/drone-ice-radar"
     }
 ];
 
