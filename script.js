@@ -3,16 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-25 03:31:55 UTC
+// Last updated: 2026-12-26 03:30:12 UTC
 const newsData = [
     {
         id: 1,
-        title: "This budget system probes beneath the ice to discover its secrets",
-        excerpt: "This budget system probes beneath the ice to discover its secrets...",
+        title: "Air, sea, and land drones hold the line in Ukraine—and transform warfare",
+        excerpt: "Air, sea, and land drones hold the line in Ukraine—and transform warfare...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-25",
-        url: "https://spectrum.ieee.org/drone-ice-radar"
+        date: "2026-12-26",
+        url: "https://spectrum.ieee.org/top-military-tech-news-2026"
+    },
+    {
+        id: 2,
+        title: "XPrize finalist tech combines with drone responders to act quickly",
+        excerpt: "XPrize finalist tech combines with drone responders to act quickly...",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-26",
+        url: "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"
+    },
+    {
+        id: 3,
+        title: "Retrofitting sites and moving servers underground pose engineering challenges",
+        excerpt: "Retrofitting sites and moving servers underground pose engineering challenges...",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-26",
+        url: "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
+    },
+    {
+        id: 4,
+        title: "Your weekly selection of awesome robot videos",
+        excerpt: "Your weekly selection of awesome robot videos...",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-26",
+        url: "https://spectrum.ieee.org/video-friday-home-cable-robot"
     }
 ];
 
