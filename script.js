@@ -3,16 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-27 02:58:28 UTC
+// Last updated: 2026-12-28 03:31:53 UTC
 const newsData = [
     {
         id: 1,
-        title: "This budget system probes beneath the ice to discover its secrets",
-        excerpt: "This budget system probes beneath the ice to discover its secrets...",
+        title: "Medical drones arrived 90 to 120 seconds faster than an ambulance during tests conducted with fake patients placed in Iraq's busy city streets",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-27",
-        url: "https://spectrum.ieee.org/drone-ice-radar"
+        date: "2026-12-28",
+        url: "https://spectrum.ieee.org/drone-vs-ambulance-drone-wins"
+    },
+    {
+        id: 2,
+        title: "For real and simulated drones, piloting with torso movements outperforms a joystick every time—and it’s easier to learn",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-28",
+        url: "https://spectrum.ieee.org/flying-a-drone-with-your-body"
+    },
+    {
+        id: 3,
+        title: "In Vanuatu, delivery drones will fly vaccines to isolated villages beginning in September",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-28",
+        url: "https://spectrum.ieee.org/drone-delivery-becomes-a-reality-in-remote-pacific-islands"
+    },
+    {
+        id: 4,
+        title: "In Rwanda, the drone delivery startup Zipline is now bringing blood across mountains",
+        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        category: "technology",
+        source: "IEEE Spectrum",
+        date: "2026-12-28",
+        url: "https://spectrum.ieee.org/when-drone-delivery-makes-sense-when-youre-flying-lifesaving-blood-to-hospitals"
     }
 ];
 
