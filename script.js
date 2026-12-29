@@ -3,43 +3,43 @@
 // ==========================================
 
 // Real News Data with Verified Sources
-// Last updated: 2026-12-28 03:31:53 UTC
+// Last updated: 2026-12-29 05:02:01 UTC
 const newsData = [
     {
         id: 1,
-        title: "Medical drones arrived 90 to 120 seconds faster than an ambulance during tests conducted with fake patients placed in Iraq's busy city streets",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "Air, sea, and land drones hold the line in Ukraine—and transform warfare",
+        excerpt: "Air, sea, and land drones hold the line in Ukraine—and transform warfare...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-28",
-        url: "https://spectrum.ieee.org/drone-vs-ambulance-drone-wins"
+        date: "2026-12-29",
+        url: "https://spectrum.ieee.org/top-military-tech-news-2026"
     },
     {
         id: 2,
-        title: "For real and simulated drones, piloting with torso movements outperforms a joystick every time—and it’s easier to learn",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "XPrize finalist tech combines with drone responders to act quickly",
+        excerpt: "XPrize finalist tech combines with drone responders to act quickly...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-28",
-        url: "https://spectrum.ieee.org/flying-a-drone-with-your-body"
+        date: "2026-12-29",
+        url: "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist"
     },
     {
         id: 3,
-        title: "In Vanuatu, delivery drones will fly vaccines to isolated villages beginning in September",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "Retrofitting sites and moving servers underground pose engineering challenges",
+        excerpt: "Retrofitting sites and moving servers underground pose engineering challenges...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-28",
-        url: "https://spectrum.ieee.org/drone-delivery-becomes-a-reality-in-remote-pacific-islands"
+        date: "2026-12-29",
+        url: "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
     },
     {
         id: 4,
-        title: "In Rwanda, the drone delivery startup Zipline is now bringing blood across mountains",
-        excerpt: "Latest developments in drone technology from IEEE Spectrum.",
+        title: "Your weekly selection of awesome robot videos",
+        excerpt: "Your weekly selection of awesome robot videos...",
         category: "technology",
         source: "IEEE Spectrum",
-        date: "2026-12-28",
-        url: "https://spectrum.ieee.org/when-drone-delivery-makes-sense-when-youre-flying-lifesaving-blood-to-hospitals"
+        date: "2026-12-29",
+        url: "https://spectrum.ieee.org/video-friday-home-cable-robot"
     }
 ];
 
